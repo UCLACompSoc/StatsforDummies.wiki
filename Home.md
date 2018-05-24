@@ -13,4 +13,5 @@ Welcome to the StatsforDummies wiki!
 * Support Vector Machines
 * Basic neural networks frameworks (PyTorch)- (Recurrent NN, LSTM, Recursive NN, CNN, Adversarial Nets)
 * Time Series
+* Causal Inference
 
